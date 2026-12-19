@@ -9,3 +9,4 @@ window.copyText = async function (text) {
     return false;
   }
 };
+
