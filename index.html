@@ -5,18 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>URL Shortener</title>
 
- <!-- <link rel="stylesheet" href="style.css"> -->
-
-  <!-- PyScript: lets the browser run Python (check pyscript.net for newer releases) -->
-  <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css">
-  <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
-
-  <!-- Our JavaScript helpers (loaded before Python starts) -->
+  <link rel="stylesheet" href="style.css">
   <script src="script.js"></script>
 </head>
 <body>
-  <div id="loader">Loading Python… (first load takes a few seconds)</div>
-
   <main class="card">
     <h1>URL Shortener</h1>
     <p class="subtitle">let's make a minimal url.... </p>
@@ -33,7 +25,5 @@
     <div id="history"></div>
   </main>
 
-  <!-- Python code runs here -->
-  <script type="py" src="main.py"></script>
 </body>
 </html>
